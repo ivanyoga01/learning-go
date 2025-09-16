@@ -1,0 +1,23 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+bin/
+tmp/
+*.out
+
+# Dependency directories
+vendor/
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
+
+# Config / env
+*.env
+.env*
